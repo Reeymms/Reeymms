@@ -7,6 +7,7 @@ I’m a Computer Information Systems graduate from Illinois Tech with a minor in
 
 - **Fintech & Digital Payments**
 - **Data Analytics & Business Intelligence**
+- **Data Structures & Algorithms**
 - **SQL & Relational Database Design**
 - **Machine Learning for Financial Data**
 - **Entrepreneurship & Product Innovation**
