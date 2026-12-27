@@ -2,6 +2,14 @@
 
 I’m a Computer Information Systems graduate from Illinois Tech with a minor in Finance.
 
+
+### Academic & Technical Interests
+
+- **Fintech & Digital Payments**
+- **Data Analytics & Business Intelligence**
+- **SQL & Relational Database Design**
+- **Machine Learning for Financial Data**
+- **Entrepreneurship & Product Innovation**
 ## Tech Stack
 
 [![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)](https://github.com/Reeymms/real-estate-management-app)
